@@ -8,8 +8,8 @@ export default function SearchBox({ updateInfo }) {
 
     let [error, setError] = useState(false);
 
-    const API_URL  = "https://api.openweathermap.org/data/2.5/weather";
-    const API_KEY= "b7a523f1f3a8ad351761483aaf77c638"
+    const API_URL  = "API_URL"; // Replace with the actual API URL
+    const API_KEY= "API_KEY"; // Replace with your actual API key
 
 
     let getWeatherInfo = async(city) => {
